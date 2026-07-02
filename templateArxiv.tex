@@ -1,3 +1,4 @@
+% !TEX root = templateArxiv.tex
 \documentclass{article}
 
 
@@ -14,15 +15,17 @@
 \usepackage{lipsum}
 \usepackage{fancyhdr}       % header
 \usepackage{graphicx}       % graphics
-\graphicspath{{media/}}     % organize your images and other figures under media/ folder
+\graphicspath{{media/}{logo/}} % organize your images and other figures under media/ folder
 
 %Header
 \pagestyle{fancy}
 \thispagestyle{empty}
-\rhead{ \textit{ }} 
 
 % Update your Headers here
-\fancyhead[LO]{Running Title for Header}
+% Header: a horizontal rule with the Hunyuan logo sitting on it (centered)
+\fancyhf{} % clear all header/footer fields
+\fancyhead[L]{\includegraphics[height=5.0ex]{hunyuanlogo.png}}
+\renewcommand{\headrulewidth}{0.4pt} % the horizontal line under the header
 % \fancyhead[RE]{Firstauthor and Secondauthor} % Firstauthor et al. if more than 2 - must use \documentclass[twoside]{article}
 
 
@@ -39,7 +42,7 @@
 \author{
     Fangrui Lv\equalcontrib,
     Yulin Fei\equalcontrib,
-    Shitao Xiao\projectleader\\
+    Shitao Xiao\projectleader\\[0.6em]
     Tencent Hunyuan\\
     \texttt{\{shitaoxiao\}@tencent.com}
 }
